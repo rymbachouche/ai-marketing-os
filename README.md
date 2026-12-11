@@ -4,9 +4,9 @@
 
 [![tests](https://github.com/rymbachouche/ai-marketing-os/actions/workflows/tests.yml/badge.svg)](https://github.com/rymbachouche/ai-marketing-os/actions/workflows/tests.yml)
 
-Built by [Rym Bachouche](https://www.linkedin.com/in/rymbachouche) from the method she has used
-with 600+ ventures across MENA, Africa and Europe since 2022, and from the AI system she runs her
-own marketing team on today.
+Built by me, [Rym Bachouche](https://www.linkedin.com/in/rymbachouche), from two things: the
+go-to-market method I teach at People of Growth, which has supported 600+ ventures across MENA,
+Africa and Europe since 2022, and the AI system I run my own marketing team on today.
 
 For founders and small teams with little budget, little marketing experience and little time,
 who want AI to do the work and make it fit *their* business. Built first for a case the Gulf sees a lot right
