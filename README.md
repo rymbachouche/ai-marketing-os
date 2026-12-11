@@ -1,0 +1,172 @@
+# ai-marketing-os
+
+**A second brain that runs go-to-market with you, when it's just you.**
+
+[![tests](https://github.com/rymbachouche/ai-marketing-os/actions/workflows/tests.yml/badge.svg)](https://github.com/rymbachouche/ai-marketing-os/actions/workflows/tests.yml)
+
+Built by [Rym Bachouche](https://www.linkedin.com/in/rymbachouche) from the method she has used
+with 600+ ventures across MENA, Africa and Europe since 2022, and from the AI system she runs her
+own marketing team on today.
+
+For founders and small teams with little budget, little marketing experience and little time,
+who want AI to do the work and make it fit *their* business. Built first for a case the Gulf sees a lot right
+now: a tech startup entering the UAE, then Saudi Arabia.
+
+> This repo is a showcase. Four skills run for free: `/setup`, `/goal-maths`, `/gulf-entry-check`
+> and `/check`. The full second brain is in private testing.
+
+## Why it's different
+
+Most AI marketing tools write content. This one coaches, the way I coach founders: it finds the real
+problem first, then moves you one step at a time.
+
+| When a founder says | An AI writing tool | This brain |
+| --- | --- | --- |
+| "We need more sales" | Writes cold emails | Asks first: is it a sales problem, or a go-to-market problem? It's usually the second |
+| "Our customers are SMEs in the GCC" | Writes for SMEs in the GCC | Narrows by readiness, not industry: "Name 10 who'd take your call this week" |
+| "Here's our website" | Rewrites it | The five-second test: can a stranger say what you do in five seconds? |
+| "We want 10 clients this year" | Agrees | Works it backwards: 10 clients in 12 months → about 1 close a month → at 1 in 5 deals won, 5 new deals every month. Is that real? |
+| "We lost the deal" | Moves on | "There are reasons they said no. Do you really know them?" |
+| "Let's launch in Saudi" | Writes a launch plan | Checks the fundamentals first. Going abroad with weak fundamentals only makes them bigger |
+
+Every diagnosis ends the way my coaching reports do: **"Your main constraint is X, not Y."** One
+bottleneck, named, instead of ten scattered worries. Then one next step.
+
+## The journey
+
+```mermaid
+flowchart LR
+    S[SETUP<br/>10 questions,<br/>your main constraint] --> E[EXPLORE<br/>GTM roadmap,<br/>market, value]
+    E --> D[DISCOVER<br/>ideal customer,<br/>10 real names]
+    D --> V[DEVELOP<br/>message, channels,<br/>content]
+    V --> M[MASTER<br/>growth, sales,<br/>partnerships]
+    M -.->|the market answers| E
+    style S fill:#e8f5e9
+```
+
+Go-to-market is a process, not a one-time project. Each step adds a piece to one living plan, and
+the loop goes round again when customers answer.
+
+| Step | What you walk away with |
+| --- | --- |
+| **Setup** (free) | Your business on one page, and your main constraint named |
+| **Goal maths** (free) | Your goal worked back to a weekly number, and a straight answer: does it add up? |
+| Explore | A GTM roadmap: product, market, message and channel that fit; one 90-day goal worked backwards |
+| Discover | An ideal customer you can defend, 10 real names, and the 5 questions to ask them |
+| Develop | One message your customer would repeat to a friend; the channel where they already look |
+| Master | A pipeline that adds up, a partner channel ("sell without selling"), and the lessons kept |
+| **Gulf entry check** (free) | UAE and Saudi checked one by one: go, go with conditions, or not yet |
+| **Check** (free) | Any page, post or pitch tested before a customer sees it |
+
+## See it on an example
+
+[`examples/gulf-ai-startup/`](examples/gulf-ai-startup/) follows a 12-person UK startup with an AI
+tool for finance teams, opening in Dubai and planning Saudi Arabia for year two. A profile many
+startups share right now: in 2025, 75% of the 1,690 startups backed by Dubai Chamber of Digital
+Economy were global firms, and AI and fintech were among the biggest groups ([WAM, January 2026](https://www.wam.ae/en/article/bycu82i-dubai-chamber-digital-economy-supports)).
+
+You'll see what the brain produced at each step: the setup, the constraint it found, the customer
+it narrowed to, the message, and the pipeline maths. And what each free skill returned:
+
+- [`business.md`](examples/gulf-ai-startup/business.md): what `/setup` wrote
+- [`goal-maths.md`](examples/gulf-ai-startup/outputs/goal-maths.md): 15 customers worked back to 2 conversations a week. Verdict: doesn't add up, and the way out
+- [`gulf-entry-check.md`](examples/gulf-ai-startup/outputs/gulf-entry-check.md): UAE not yet, Saudi not this year, and why
+- [`check.md`](examples/gulf-ai-startup/outputs/check.md): their homepage headline, failed and fixed
+
+## How it works
+
+Plain English in, the right skill and the right rules out. For the phrases it knows, you don't
+need the commands.
+
+```mermaid
+flowchart LR
+    U["You type:<br/>'is my goal realistic?'"] --> H{{UserPromptSubmit hook}}
+    H --> R[skill_router.py<br/>names the skill that fits]
+    H --> L[rule_loader.py<br/>loads only the rules<br/>this message needs]
+    R --> C[Claude]
+    L --> C
+    C --> S[".claude/skills/<br/>setup · goal-maths ·<br/>gulf-entry-check · check"]
+    S --> B[("brain/<br/>business · decisions · lessons")]
+    B -. read first, every session .-> C
+```
+
+- **Routing.** A hook runs before every message. [`skill_router.py`](scripts/skill_router.py) suggests a skill from the
+  team's real phrasing, typos included, plus the trigger phrases in each skill's description, so
+  a new skill routes without code changes
+- **Rules that load when they apply.** Each rule is one note in [`rules/`](rules/) with trigger
+  words and a short core. [`rule_loader.py`](scripts/rule_loader.py) puts the matching ones in
+  front of Claude, three at most. A long rulebook read once at the start gets followed less than a short rule shown
+  at the moment it matters
+- **Memory in plain files.** Your business, decisions and lessons live in `brain/`, read at the
+  start of every session. Nothing to set up, no database
+- **Tested.** [`tests/`](tests/) checks that plain sentences reach the right skill, short answers
+  route nowhere, every rule loads on its own words and not inside other words, and the hooks survive
+  accents, bad input and a missing Python. They run on Mac, Windows and Linux on every push (the
+  hook commands themselves are run on Mac and Linux)
+
+## Built for how people actually work
+
+Founders building alone are juggling ten things. So the brain is built to keep them moving, not to
+add homework:
+
+- **One next step on screen**, with a real time estimate. Never a list of 30
+- **"Step 2 of 5 done. Next: your message."** You never have to ask where you are
+- **"Where was I?"** works after a week away. So does "I'm stuck": you get one 5-minute way in
+- **Ideas get parked**, so they don't derail today's task
+- **Questions come with their options.** Pick one, or say your own
+- **No guilt words.** "Waiting since Tuesday", never "overdue"
+- **Ship at 100.** Every task has a "done =" line, so you stop polishing at 200
+- **It remembers.** Your business, decisions and lessons live in plain files. So you don't explain it twice
+- **It's told not to make things up.** No invented numbers, customers or testimonials: it asks.
+  Still read what it writes
+- **It writes, you publish.** Nothing goes out without you
+- **It learns.** Correct it twice on the same thing and it offers to make it a rule
+
+In this preview these habits are instructions Claude follows, in [`CLAUDE.md`](CLAUDE.md). In the full
+second brain each one has its own skill.
+
+## Try the free part
+
+You need [Claude Code](https://claude.com/claude-code) (it runs on a paid Claude plan) and [Python 3](https://www.python.org/downloads/),
+which most Macs and Linux machines already have.
+
+```bash
+git clone https://github.com/rymbachouche/ai-marketing-os.git && cd ai-marketing-os && claude
+```
+
+Type `/setup`. About 5 minutes for the first 3 questions. Then `/goal-maths` on your 12-month goal,
+`/gulf-entry-check` if the UAE or Saudi Arabia is next, and `/check` on your homepage or your pitch.
+Or just say it: "is my goal realistic?", "are we ready for Saudi?", "check this".
+
+No Python? The skills still work; only the automatic routing is off, and you type `/setup` yourself.
+
+To run the tests: `python3 -m unittest discover tests` (on Windows: `python -m unittest discover tests`). They run on Mac, Windows and Linux on every push.
+
+Your answers are saved in `brain/` on your computer, and Git ignores them, so they don't get pushed
+by mistake. Claude reads them during the session, like anything else you share with it.
+
+## What I believe
+
+- If it's for everyone, it's for no one
+- Nobody buys a product. Everybody buys value
+- If you're not solving a pain, you can only sell on trust
+- Fall in love with the problem you're solving, not the solution
+- Fix the process first, then add AI
+- It's not translation. It's localizing the meaning
+
+## About
+
+I'm a go-to-market and growth executive: 17+ years taking B2B SaaS, AI and data products to market
+across EMEA and the GCC. I lead marketing at CNTXT AI, and I founded People of Growth, a
+go-to-market and venture-building practice that has supported 600+ ventures.
+
+Some tools inside the method are well-known and credited where used: Jobs to be Done (Clayton
+Christensen, Tony Ulwick), OKRs (John Doerr), the four fits (Brian Balfour).
+
+[LinkedIn](https://www.linkedin.com/in/rymbachouche)
+
+## Rights
+
+© 2026 Rym Bachouche. All rights reserved. You may clone this repo and run the four free skills
+for your own business, and edit your own copy for that use. Publishing, redistributing or reselling
+any part of it, or using it to build a product or service for others, needs written permission.
