@@ -33,11 +33,21 @@ class SkillRouter(unittest.TestCase):
         "check this": "check",
         "can you double check my homepage": "check",
         "is this clear": "check",
-        "are we ready for the gulf": "gulf-entry-check",
-        "should we launch in Saudi": "gulf-entry-check",
-        "thinking of expanding to Dubai": "gulf-entry-check",
+        "are we ready for the gulf": "go-abroad",
+        "are we ready to go abroad": "go-abroad",
+        "should we expand to another country": "go-abroad",
+        "can we sell in Germany": "go-abroad",
+        "are we ready for Brazil?": "go-abroad",
+        "ready to launch in Japan": "go-abroad",
+        "open the UK page": None,
+        "go to the global settings": None,
+        "internationalisation, where are we": "go-abroad",
+        "open the new marketing page": None,
+        "let's go to the next step": None,
+        "should we launch in Saudi": "go-abroad",
+        "thinking of expanding to Dubai": "go-abroad",
         "we lost the deal, postpone it": None,
-        "expand to Dubai next year": "gulf-entry-check",
+        "expand to Dubai next year": "go-abroad",
         "the file is in /tmp, is it clear": "check",
         "see you at the check-in desk": None,
     }
@@ -71,6 +81,30 @@ class Skills(unittest.TestCase):
                 head = f.read_text(encoding="utf-8")[:2000]
                 self.assertRegex(head, rf"(?m)^name: {re.escape(f.parent.name)}$")
                 self.assertRegex(head, r"(?m)^description: \".{40,}\"$")
+
+
+class GoAbroad(unittest.TestCase):
+    """The 15 Ps: none missing, and the sample output adds up."""
+
+    LETTERS = [(90, "A"), (70, "B"), (50, "C"), (30, "D"), (0, "E")]
+
+    def test_fifteen_ps_two_questions_each(self):
+        t = (ROOT / ".claude/skills/go-abroad/SKILL.md").read_text(encoding="utf-8")
+        rows = re.findall(r"^\| [1-5] \| \*\*(\w+)\*\* \| (.+) \|$", t, re.M)
+        self.assertEqual(len({name for name, _ in rows}), 15)
+        for name, questions in rows:
+            with self.subTest(p=name):
+                self.assertEqual(questions.count("?"), 2)
+
+    def test_sample_score_adds_up(self):
+        t = (ROOT / "examples/ai-startup-going-abroad/outputs/go-abroad.md").read_text(encoding="utf-8")
+        scores = [int(n) for n in re.findall(r"^[A-Z][a-z]+ +(\d+)/10 ", t, re.M)]
+        letter, total, percent = re.search(r"^([A-E]) · (\d+) / 150 = (\d+)%", t, re.M).groups()
+        self.assertEqual(len(scores), 15)
+        self.assertEqual(sum(scores), int(total))
+        exact = sum(scores) * 100 / 150
+        self.assertEqual(round(exact), int(percent))
+        self.assertEqual(next(l for floor, l in self.LETTERS if exact >= floor), letter)
 
 
 class RuleLoader(unittest.TestCase):
@@ -113,7 +147,7 @@ class Hooks(unittest.TestCase):
     def test_accents_and_arrows_never_silence_a_hook(self):
         for enc in ["ascii", "cp1252", "utf-8"]:
             with self.subTest(encoding=enc):
-                self.assertIn("/gulf-entry-check", self.run_hook("skill_router.py", "café → should we launch in Saudi", enc))
+                self.assertIn("/go-abroad", self.run_hook("skill_router.py", "café → should we launch in Saudi", enc))
                 self.assertIn("They publish", self.run_hook("rule_loader.py", "café → publish it", enc))
 
     def test_bad_input_exits_quietly(self):

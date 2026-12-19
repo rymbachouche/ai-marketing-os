@@ -22,10 +22,18 @@ import sys
 SKILLS = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".claude", "skills")
 
 # skill -> regexes on the words people really use (lowercase). Keep each line short.
+PLACE = (r"(the |an? )?((an?other|new|foreign) (country|market)|gulf|gcc|mena|middle east|africa|europe|asia|latam|uae|dubai|"
+         r"abu dhabi|saudi( arabia)?|ksa|riyadh|qatar|kuwait|bahrain|oman|egypt|jordan|lebanon|morocco|tunisia|algeria|nigeria|"
+         r"kenya|ghana|senegal|south africa|france|germany|spain|italy|portugal|netherlands|belgium|switzerland|poland|sweden|"
+         r"ireland|uk|united kingdom|turkey|usa?|united states|canada|mexico|brazil|india|pakistan|singapore|indonesia|"
+         r"japan|korea|china|australia)")
+
 WORDS = {
     "setup": [r"\bset ?up\b", r"\bget to know my business\b", r"\bwhere do i start\b"],
     "goal-maths": [r"\b(is|are) (my|our|the) (goal|target)s? (realistic|doable|possible)\b", r"\bwork (it|this|the goal) backwards?\b", r"\bhow many (deals|leads|meetings|clients|customers) do (i|we) need\b"],
-    "gulf-entry-check": [r"\b(launch|expand|enter|go|move|open)(ing)? (in|into|to)? ?(the )?(gulf|gcc|uae|saudi|ksa|dubai|riyadh|abu dhabi)\b", r"\bready for (the )?(gulf|gcc|uae|saudi|ksa)\b"],
+    "go-abroad": [r"\b(go|going|expand|expanding|sell|selling|launch|launching) (abroad|overseas|international(ly)?|global(ly)?)\b",
+                  r"\b(launch|expand|open|move|sell)(ing)? (up )?(in|into|to) " + PLACE + r"\b", r"\benter(ing)? " + PLACE + r"\b",
+                  r"\bready for " + PLACE + r"\b", r"\binternationali[sz]"],
     "check": [r"\bis (it|this) (good|clear|the best)\b", r"\b(cross|double) ?-?check\b", r"\bbreak (this|it)\b", r"\bcheck (this|my)\b"],
 }
 
@@ -45,7 +53,7 @@ def descriptions():
 
 def route(text):
     t = " ".join(text.lower().split())
-    if len(t.split()) < 2 and not re.match(r"^(setup|check|goal|gulf)\b", t):
+    if len(t.split()) < 2 and not re.match(r"^(setup|check|goal|abroad)\b", t):
         return []
     have = descriptions()
     named = "|".join(re.escape(n) for n in have)

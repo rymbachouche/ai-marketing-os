@@ -39,4 +39,4 @@ real problem first, then move them one step at a time.
 
 ## Plain sentences that work
 
-"where was I" · "I'm stuck" → one 5-minute way in · "is my goal realistic?" → `/goal-maths` · "are we ready for Saudi?" → `/gulf-entry-check` · "is this good?" → `/check` · "idea: ..." → parked, back to the task
+"where was I" · "I'm stuck" → one 5-minute way in · "is my goal realistic?" → `/goal-maths` · "are we ready to go abroad?" → `/go-abroad` · "is this good?" → `/check` · "idea: ..." → parked, back to the task

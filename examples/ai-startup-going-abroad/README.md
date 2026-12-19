@@ -1,4 +1,4 @@
-# Example: a UK AI startup enters the Gulf
+# Example: a UK AI startup goes abroad
 
 *Global AI and fintech startups are among the biggest groups opening in Dubai today ([WAM, January 2026](https://www.wam.ae/en/article/bycu82i-dubai-chamber-digital-economy-supports)).
 This example walks one of them through the method.*
@@ -45,4 +45,4 @@ teams. Opening in Dubai, Saudi Arabia planned for year two.
 *In the full second brain, each of these steps is a skill that runs with you, one question at a time.*
 
 **What the free skills returned for this startup, right after setup:** [`/goal-maths`](outputs/goal-maths.md) ·
-[`/gulf-entry-check`](outputs/gulf-entry-check.md) · [`/check`](outputs/check.md)
+[`/go-abroad`](outputs/go-abroad.md) · [`/check`](outputs/check.md)

@@ -1,0 +1,37 @@
+# Example output: `/go-abroad`
+*What `/go-abroad` adds to `brain/business.md` for the startup in this example, right after `/setup`
+and `/goal-maths`. The country is the UAE. Saudi Arabia would need its own score.*
+
+## Ready to go abroad? · United Arab Emirates
+
+```
+D · 73 / 150 = 49% · Don't know: 2 of 30
+Main constraint: no way to reach the buyers, not the product
+
+Promoters       7/10   Founders committed for 2 years; first time selling abroad
+Product         7/10   Month-end in 2 days, not 8 (not proven here); no Arabic yet
+Pricing         5/10   USD 1,200 (AED 4,400) a month, not tested against local prices
+Predisposition  5/10   Two people have worked abroad; one speaks Arabic
+Purpose         9/10   Buyers there are switching to cloud ERPs now; it fits the 3-year plan
+Promotion       2/10   Cold LinkedIn: 40 sent, 1 reply
+Proficiency     5/10   Nobody has opened a market; 3 sales processes run to the end
+Production      5/10   Could take 10 customers; support only in UK hours
+Payment         2/10   USD 3,000 (AED 11,000) a month; next round: don't know
+Positioning     6/10   Good references in the UK, none in the UAE
+People          5/10   Finance heads, 50 to 500 staff; who signs is still unclear
+Paperwork       1/10   Licence: don't know; data rules: heard about them in 2 lost deals
+Potential       6/10   Knows the segment, has not counted it
+Purchasers      3/10   Knows the options, has no channel ready
+Partnership     5/10   ERP partners exist; none asked yet
+
+Weakest three: Paperwork, Promotion, Payment
+Way in: partner with a local ERP firm, because money and reach are both short
+        · Changes if: 5 ERP firms say no. Then test from home with a launch kit
+Next step: ask 2 ERP partners who their last 10 cloud switchers were, this week · Done = 2 calls booked
+```
+
+**Not yet: Payment is one of the holes.** Don't open an office. A partner costs a share of each
+sale, not a year of rent.
+
+**What "don't know" does to the score.** Leave the two unknowns out and it reads 73 / 140 = 52%, a C.
+Nothing got better; two questions just went missing.

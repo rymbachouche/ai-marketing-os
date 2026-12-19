@@ -9,10 +9,10 @@ go-to-market method I teach at People of Growth, which has supported 600+ ventur
 Africa and Europe since 2022, and the AI system I run my own marketing team on today.
 
 For founders and small teams with little budget, little marketing experience and little time,
-who want AI to do the work and make it fit *their* business. Built first for a case the Gulf sees a lot right
-now: a tech startup entering the UAE, then Saudi Arabia.
+who want AI to do the work and make it fit *their* business. Built first for startups that want to
+sell in a new country.
 
-> This repo is a showcase. Four skills run for free: `/setup`, `/goal-maths`, `/gulf-entry-check`
+> This repo is a showcase. Four skills run for free: `/setup`, `/goal-maths`, `/go-abroad`
 > and `/check`. The full second brain is in private testing.
 
 ## Why it's different
@@ -23,11 +23,11 @@ problem first, then moves you one step at a time.
 | When a founder says | An AI writing tool | This brain |
 | --- | --- | --- |
 | "We need more sales" | Writes cold emails | Asks first: is it a sales problem, or a go-to-market problem? It's usually the second |
-| "Our customers are SMEs in the GCC" | Writes for SMEs in the GCC | Narrows by readiness, not industry: "Name 10 who'd take your call this week" |
+| "Our customers are SMEs in Europe" | Writes for SMEs in Europe | Narrows by readiness, not industry: "Name 10 who'd take your call this week" |
 | "Here's our website" | Rewrites it | The five-second test: can a stranger say what you do in five seconds? |
 | "We want 10 clients this year" | Agrees | Works it backwards: 10 clients in 12 months → about 1 close a month → at 1 in 5 deals won, 5 new deals every month. Is that real? |
 | "We lost the deal" | Moves on | "There are reasons they said no. Do you really know them?" |
-| "Let's launch in Saudi" | Writes a launch plan | Checks the fundamentals first. Going abroad with weak fundamentals only makes them bigger |
+| "Let's launch in a new country" | Writes a launch plan | Scores 15 areas first. Going abroad with weak fundamentals only makes them bigger |
 
 Every diagnosis ends the way my coaching reports do: **"Your main constraint is X, not Y."** One
 bottleneck, named, instead of ten scattered worries. Then one next step.
@@ -55,12 +55,12 @@ the loop goes round again when customers answer.
 | Discover | An ideal customer you can defend, 10 real names, and the 5 questions to ask them |
 | Develop | One message your customer would repeat to a friend; the channel where they already look |
 | Master | A pipeline that adds up, a partner channel ("sell without selling"), and the lessons kept |
-| **Gulf entry check** (free) | UAE and Saudi checked one by one: go, go with conditions, or not yet |
+| **Ready to go abroad?** (free) | 15 areas scored for one country, a letter from A to E, your weakest three, and how to go in |
 | **Check** (free) | Any page, post or pitch tested before a customer sees it |
 
 ## See it on an example
 
-[`examples/gulf-ai-startup/`](examples/gulf-ai-startup/) follows a 12-person UK startup with an AI
+[`examples/ai-startup-going-abroad/`](examples/ai-startup-going-abroad/) follows a 12-person UK startup with an AI
 tool for finance teams, opening in Dubai and planning Saudi Arabia for year two. A profile many
 startups share right now: in 2025, 75% of the 1,690 startups backed by Dubai Chamber of Digital
 Economy were global firms, and AI and fintech were among the biggest groups ([WAM, January 2026](https://www.wam.ae/en/article/bycu82i-dubai-chamber-digital-economy-supports)).
@@ -68,10 +68,10 @@ Economy were global firms, and AI and fintech were among the biggest groups ([WA
 You'll see what the brain produced at each step: the setup, the constraint it found, the customer
 it narrowed to, the message, and the pipeline maths. And what each free skill returned:
 
-- [`business.md`](examples/gulf-ai-startup/business.md): what `/setup` wrote
-- [`goal-maths.md`](examples/gulf-ai-startup/outputs/goal-maths.md): 15 customers worked back to 2 conversations a week. Verdict: doesn't add up, and the way out
-- [`gulf-entry-check.md`](examples/gulf-ai-startup/outputs/gulf-entry-check.md): UAE not yet, Saudi not this year, and why
-- [`check.md`](examples/gulf-ai-startup/outputs/check.md): their homepage headline, failed and fixed
+- [`business.md`](examples/ai-startup-going-abroad/business.md): what `/setup` wrote
+- [`goal-maths.md`](examples/ai-startup-going-abroad/outputs/goal-maths.md): 15 customers worked back to 2 conversations a week. Verdict: doesn't add up, and the way out
+- [`go-abroad.md`](examples/ai-startup-going-abroad/outputs/go-abroad.md): 49%, a D, and why a partner is the way in
+- [`check.md`](examples/ai-startup-going-abroad/outputs/check.md): their homepage headline, failed and fixed
 
 ## How it works
 
@@ -85,7 +85,7 @@ flowchart LR
     H --> L[rule_loader.py<br/>loads only the rules<br/>this message needs]
     R --> C[Claude]
     L --> C
-    C --> S[".claude/skills/<br/>setup · goal-maths ·<br/>gulf-entry-check · check"]
+    C --> S[".claude/skills/<br/>setup · goal-maths ·<br/>go-abroad · check"]
     S --> B[("brain/<br/>business · decisions · lessons")]
     B -. read first, every session .-> C
 ```
@@ -135,8 +135,8 @@ git clone https://github.com/rymbachouche/ai-marketing-os.git && cd ai-marketing
 ```
 
 Type `/setup`. About 5 minutes for the first 3 questions. Then `/goal-maths` on your 12-month goal,
-`/gulf-entry-check` if the UAE or Saudi Arabia is next, and `/check` on your homepage or your pitch.
-Or just say it: "is my goal realistic?", "are we ready for Saudi?", "check this".
+`/go-abroad` if a new country is next (about 10 minutes), and `/check` on your homepage or your pitch.
+Or just say it: "is my goal realistic?", "are we ready to go abroad?", "check this".
 
 No Python? The skills still work; only the automatic routing is off, and you type `/setup` yourself.
 
@@ -161,7 +161,9 @@ across EMEA and the GCC. I lead marketing at CNTXT AI, and I founded People of G
 go-to-market and venture-building practice that has supported 600+ ventures.
 
 Some tools inside the method are well-known and credited where used: Jobs to be Done (Clayton
-Christensen, Tony Ulwick), OKRs (John Doerr), the four fits (Brian Balfour).
+Christensen, Tony Ulwick), OKRs (John Doerr), the four fits (Brian Balfour). The 15 Ps come from the internationalisation
+training I co-led at People of Growth, adapted here from an export-readiness questionnaire to
+software and services.
 
 [LinkedIn](https://www.linkedin.com/in/rymbachouche)
 
