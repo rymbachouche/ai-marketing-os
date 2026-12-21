@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/skill_router.py\" --hook 2>/dev/null || python \"$CLAUDE_PROJECT_DIR/scripts/skill_router.py\" --hook 2>/dev/null || true"
+          },
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/rule_loader.py\" --hook 2>/dev/null || python \"$CLAUDE_PROJECT_DIR/scripts/rule_loader.py\" --hook 2>/dev/null || true"
+          }
+        ]
+      }
+    ]
+  }
+}

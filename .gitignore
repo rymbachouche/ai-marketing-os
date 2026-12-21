@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+*.log
+
+# Your business notes stay on your computer, never in git
+brain/*.md
