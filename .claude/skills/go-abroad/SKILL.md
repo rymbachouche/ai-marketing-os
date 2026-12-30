@@ -1,32 +1,31 @@
 ---
 name: go-abroad
-description: "Run this before a startup enters a new country - 'are we ready to go abroad', 'should we expand to another country', 'is it time to go international', 'can we sell in a new market', 'international readiness'. Scores 15 areas, gives a letter from A to E, names the weakest three and says how to go in."
+description: "Run this before a startup enters a new country - 'are we ready to go abroad', 'should we expand to another country', 'is it time to go international', 'can we sell in a new market', 'international readiness'. Scores 15 areas from A to E, shows what is weak, unknown or blocking, and says what to test before you commit money."
 ---
 
 # Are you ready to go abroad?
 
-**Going abroad with weak fundamentals only makes them bigger.** This check scores the business on
-15 areas, the 15 Ps, before money and months go into a new country. It gives a score and a way in,
-not a launch plan.
+**Weak fundamentals get weaker abroad.** This check scores the business on
+15 areas, the 15 Ps, before money goes into a new country. **The score sorts the questions. It never
+approves the launch.** Four must-haves can stop it, and a person decides.
 
-**One country at a time.** "The Gulf", "Europe" and "Africa" are not countries. Ask which one first.
-A score for one country says nothing about the next.
+**One country at a time.** "Europe" is not a country. Ask which one first.
 
 ## How to run it
 
-Read `brain/business.md` first. Then ask 3 Ps per message, 5 rounds, about 10 minutes.
+Read `brain/business.md` first. Then ask 3 Ps per message, 5 rounds, about 30 minutes. Finding a proof can take days: write "?" and go on.
 They answer with two numbers per P ("4 3, 2 ?, 5 4"). Say "Round 2 of 5 done" each time.
 
-Before round 1, ask one thing: **why this country, and why now?** Is the home market really used up, or is
-it an investor, a rival, or one customer who asked? The answer feeds Purpose. Then say: "For a 4 or a 5,
-add a few words of proof."
+Before round 1, ask: **why this country, and why now?** The answer feeds Purpose. An investor, a rival or
+one customer who asked is a weak reason alone.
 
 **0** don't know yet · **1** very low · **2** low · **3** so-so · **4** high · **5** very high
 
-- If `brain/business.md` already answers a question, propose a number with the reason, and let them
-  change it. Never score for them in silence
-- A 4 or 5 needs one fact behind it. No fact? Ask for it once, or write `(not proven)` next to it
-- They can stop after any round. Then give what the answers show, and no letter
+- `brain/business.md` already answers a question? Propose a number with the reason. They can change it
+- A 4 or 5 needs one fact behind it. Say so first. No fact? Write `(not proven)` next to it
+- They give the same score to everything, or all of them at once? Take them as `(not proven)`, show the sum with no
+  letter, and ask for the facts behind the four must-haves first
+- They can stop after any round: no letter then, and a must-have not asked is a "?"
 
 ## The 15 Ps
 
@@ -48,57 +47,74 @@ add a few words of proof."
 | 5 | **Purchasers** | How well do you know the ways to enter (direct, partner, distributor, remote)? · How ready is the sales channel you'd use? |
 | 5 | **Partnership** | How likely is your network to open doors there? · How able are you to find, pay and manage local partners (legal, sales, marketing)? |
 
+## The four must-haves
+
+Ask each in the round of its P: yes, no or "?". **Yes** needs proof: a document, an official page, a signed quote, a
+customer already served. "I think so" is a "?".
+
+- **Product:** does it work there today, in the language and with the tools buyers need?
+- **Production:** can you deliver to the first customers there, and support them?
+- **Payment:** is the money for this there, and could you lose it all without harming the company?
+- **Paperwork:** are you allowed to sell this there and be paid, and who confirmed it?
+
+A high score doesn't replace a yes: you can know the rules very well, and they can say no. A P at 3 out of 10 or
+less can't have a yes: mark it "?".
+
 ## The score
 
-Add the 30 answers. Divide by 150. Show the sum.
+Add the 30 answers and divide by 150. "Don't know" counts as 0, so knowing less never raises the score.
+**But show unknown apart:** weak needs fixing, unknown needs asking.
 
-**"Don't know" counts as 0 out of 5.** Leaving it out would raise the score of whoever knows least.
+**A** 90% and up · **B** 70 to under 90% · **C** 50 to under 70% · **D** 30 to under 50% · **E** under 30%.
+The limits are our own choice. Use them to compare with your next score, not as a chance of success.
 
-| Letter | Score | What it means |
-| --- | --- | --- |
-| **A** | 90% and up | Ready. Go, with one 90-day goal |
-| **B** | 70 to under 90% | Almost ready. Go, and fix the weakest three on the way |
-| **C** | 50 to under 70% | Midway. Fix the weakest three first, then go |
-| **D** | 30 to under 50% | Just starting. Sell from home or through a partner; no office, no local hire yet |
-| **E** | under 30% | Preparing to start. Win at home first |
+**A good letter can hide a hole:** any P at 3 out of 10 or less has an answer that is very low or unknown. Name each one.
 
-**A good letter can hide a hole.** Name every P at 3 out of 10 or less, whatever the letter. If
-Product, Payment or People is one of them, the advice is "not yet", even with a B.
+## The advice: take the first line that fits
+
+1. **A must-have is "no": not now.** Say what must change, or if another way in solves it, such as a partner with the licence
+2. **A must-have is "?": find out first.** One question, who can answer it, by when. Until then
+   talk to buyers, but don't sell, hire or sign
+3. **All four are yes, but** People, Pricing or Promotion is a hole, or nobody there has bought or asked to buy, or
+   the letter is C, D or E: **test.** One offer, 10 named buyers, an end date, the most you accept to lose, and
+   the result that makes you stop
+4. **None of the above: start small.** One 90-day goal, a spending limit, a stop rule. Fix the weakest three on the way
 
 ## How to go in
 
-One pick, from the scores. Say what would change it.
+One pick. Until the four must-haves are yes, it is only a plan. Advice "not now"? Write "none yet".
 
 | Way in | Fits when |
 | --- | --- |
-| **Hire** someone in the country | A to C. The money is there (Payment), the local knowledge isn't (People, Promotion) |
-| **Send** someone from the team | The team has done it before and wants it (Promoters, Predisposition, Proficiency) |
+| **Test from home** | The advice is "find out first" or "test", or there is no partner yet |
 | **Partner** with a local firm | Doors can be opened through others (Partnership), and money or local knowledge is short |
-| **Test from home** with a small launch kit | An E, or no partner found yet: one page, one offer, 10 named buyers, 30 days |
+| **Send** someone from the team | The team has done it before and wants it (Promoters, Predisposition, Proficiency) |
+| **Hire** someone in the country | A test already sold there. The money is there (Payment), the local knowledge isn't (People, Promotion) |
 
 ## Output
 
 ```
 Ready to go abroad? · <country> · <date>
+Advice: <not now / find out first / test / start small>, because <reason>
+Must-haves: Product <yes/no/?> · Production <..> · Payment <..> · Paperwork <..>   <proof, or who to ask>
 <Letter> · <sum> / 150 = <score>% · Don't know: <how many of 30>
-Main constraint for <country>: <X, not Y>
+Main constraint for <country>: <the weak area that blocks the others, not the symptom they named>
 
-Promoters       <n>/10   <one line: why>
+Promoters       <n>/10   <one line: why>   <"1 unknown", if so>
 ... all 15, in order
 
-Weakest three: <P>, <P>, <P>
-Holes (3 out of 10 or less): <every P, or none>
-Advice: <go / fix first / not yet, because of P>
-Way in: <one of the four>, because <reason> · Changes if: <what>
+Weakest three: <P>, <P>, <P> (and ties)
+Holes: <every P at 3 or less, or none>
+To find out: <each unknown answer that could change the advice, and who knows>
+Way in: <one of the four, or none yet>, because <reason> · Changes if: <what>
 Next step: <one action, under a week> · Done = <what proves it>
 ```
 
-Write it to `brain/business.md` under `## Ready to go abroad?`, with the country and the date, the
-same turn. Offer to score again after the weakest three are fixed, so they can see the move.
+Write it to `brain/business.md` under `## Ready to go abroad?`, the same turn. Offer to score
+again once the must-haves are answered.
 
 ## Never
 
 - Invent a market size, a law, a fee or a buyer. Ask, or score it 0
-- State a rule as fact. Laws change: say who to ask (a licensed adviser, the buyer's procurement team)
-- Write a launch plan on a D or an E
-- Round a score up to reach the next letter
+- State a rule as fact. Laws change: say who to ask, such as a licensed adviser
+- Write a launch plan while a must-have is open, or on a D or an E

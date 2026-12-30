@@ -9,48 +9,75 @@ description: "Run this when a goal needs checking against reality - 'is my goal 
 
 ## Ask only what's missing
 
-Read `brain/business.md` first. Ask, at most 3 at a time, only the numbers you don't have:
+Read `brain/business.md` first. Then, at most 3 at a time:
 
-1. **The goal:** customers or revenue, and by when
-2. **Price:** what one customer pays, a month or a year (revenue goals need it)
-3. **Selling months left:** months when they can really sell (a new market usually loses 2 to 4 to set-up)
-4. **Win rate:** out of 10 serious conversations, how many become customers? Don't know? Use 1 in 5 for a warm market, 1 in 10 for a new one, and mark it `(guess)`
-5. **Sales cycle:** weeks from first meeting to signed. Take it off the selling months: a deal that starts later than that won't close in time. Don't know? Say what it could change
+1. **The goal,** and by when. Customers: new ones, or the total? Revenue: which kind (table below)?
+2. **Already coming:** from today's customers, less those likely to leave, and from open deals
+3. **Price:** what one customer pays, how often, and any free period
+4. **Months to sign:** the months left, less set-up, less the time from first meeting to signed.
+   The goal is customers who pay, or monthly revenue at the end? Take any free period off too
+5. **Win rate:** serious conversations in the last months, and how many became customers. Take both counts
 6. **Time:** hours a week someone can spend selling
+
+## From the goal to customers
+
+| The goal counts | One new customer adds |
+| --- | --- |
+| Customers | 1 |
+| Revenue **signed** in the period | The full contract value |
+| **Monthly** revenue at the end | One month's price × the share of new customers still paying then |
+| Revenue **earned** in the period | The monthly price × the months they pay inside it, on average, free months off |
+
+**Customers to find = (goal − already coming) ÷ what one new customer adds.** Count "already coming" the same
+way as the goal. Open deals count at value × win rate, once. Zero or less? The goal
+is already covered. Customers who pay once add what they buy before the end.
 
 ## The maths, shown in plain lines
 
+An example, not your numbers:
+
 ```
-Goal:              15 customers in 12 months
-Selling months:    8 (first 4 for set-up)
-Closes needed:     15 ÷ 8 = about 2 a month
-Win rate:          1 in 10 (guess: new market)
-New conversations: 15 ÷ 8 × 10 = about 19 a month, 4 to 5 a week
-People to reach:   at 1 conversation per 10 people reached (guess), about 190 a month
-Time it takes:     43 people a week × 10 min + 4 to 5 calls × 40 min = about 10 hours a week (guess)
-They have:         6 hours a week, 3 deals open
+Goal:              90,000 earned in the next 12 months
+Already coming:    54,000 (today's customers, and open deals × win rate)
+To find:           36,000
+Months to sign:    6 (12, less 4 of set-up, less 2 to close a sale): months 7 to 12
+One customer adds: 1,000 a month × 2.5 paid months = 2,500
+                   (first month free, so 5, 4, 3, 2, 1 or 0 months)
+Customers to find: 36,000 ÷ 2,500 = 14.4, so 15. At a full year each, it would look like 3
+Win rate:          3 out of 15 conversations = 1 in 5 (their count, small)
+Conversations:     14.4 ÷ 6 × 5 = 12 a month, about 3 a week
+People to reach:   1 conversation for 10 reached (guess) = 120 a month
+Time it takes:     28 people a week × 10 min + 3 calls × 40 min = about 6.5 hours a week (guess)
+They have:         6 hours a week
+If they win 1 in 10: about 13 hours a week
 ```
 
-- Calculate with the exact numbers. Round only what you show, so a small goal doesn't grow at each step
-- Show every step so they can argue with it
-- Every number not given by them is marked `(guess)` with where it came from
-- A revenue goal: revenue ÷ price = customers first. A yearly price split by month counts customers who start late as paying for fewer months: say so if it matters
+- Calculate with `python3` and exact numbers. Round only what you show
+- Mark `(guess)` on every number they didn't give, with where it came from
+- **No win rate yet?** Don't borrow one. Turn it round: win rate needed = customers to find ÷ the conversations their
+  hours allow. In the example, 6 hours a week allow about 67 in 6 months: they must win a little more than 1 in 5
+- Few conversations so far? Show a worse rate too, as above. They choose it
+
+Say the answer first when the missing numbers cannot change it. People buy without talking to you? Count visits or orders instead of conversations, and items for each buyer.
 
 ## The verdict
 
-One of three, in one line:
+One of four, in one line:
 
-- **Adds up.** Here is the weekly number to track
+- **Adds up.** Only with a win rate they counted and hours they have. Here is the weekly number to track
 - **Tight.** It works only if <the one number that has to change>
-- **Doesn't add up.** Then give 3 options that differ in kind, never three versions of one:
+- **Can't say yet.** <The number> is missing. Say what it would have to be, and the smallest test: for example, count
+  the next 10 serious conversations
+- **Doesn't add up.** Also when the win rate needed is over 100%, even with no rate of their own. Give 3 options that differ in kind:
   - change the goal (smaller, or later)
   - change the maths (a narrower customer who wins more often, a higher price, a partner who brings deals)
   - change the means (more hours, or money for help)
 
-Pick one and say why. Name the trap: usually "more outreach" when the win rate is the problem.
+  Pick one and say why. Name the trap: often "more outreach" when the win rate is the problem
 
 ## Write it down
 
-Add to `brain/business.md` under `## Goal maths` (date, the lines above, the verdict). Add the weekly number to track. The decision, if they take one, goes in `brain/decisions.md`.
+Add to `brain/business.md` under `## Goal maths`: the date, the kind of goal, the lines above, the verdict, the
+weekly number. A decision goes in `brain/decisions.md`.
 
 Close with: "Your weekly number is <N conversations>. Next: <one action>, about N minutes."

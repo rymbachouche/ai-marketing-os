@@ -8,6 +8,9 @@ and `/goal-maths`. The country is the UAE. Another country would need its own sc
 cloud ERPs. No investor is pushing.
 
 ```
+Advice: find out first, because nobody has confirmed the licence, the data rules or the money
+Must-haves: Product ? (two lost deals asked for Arabic and data kept in the UAE) · Production ? (support in UK hours only)
+            · Payment ? (next round not known) · Paperwork ? (ask a licensed adviser)
 D · 73 / 150 = 49% · Don't know: 2 of 30
 Main constraint for the UAE: the customer is too broad to reach, not the product
 
@@ -29,14 +32,14 @@ Partnership     5/10   ERP partners exist; none asked yet
 
 Weakest three: Paperwork, Promotion, Payment
 Holes (3 out of 10 or less): Paperwork, Promotion, Payment, Purchasers
-Advice: not yet, because of Payment
-Way in: partner with a local ERP firm, because money and reach are both short
+To find out: can we sell there from the UK, and where must the data be kept (a licensed adviser) · is there money for 12 months (the investors)
+Way in: partner with a local ERP firm, because money and reach are both short. Only a plan until the four must-haves are yes
         · Changes if: 5 ERP firms say no. Then test from home with a launch kit
-Next step: ask 2 ERP partners who their last 10 cloud switchers were, this week · Done = 2 calls booked
+Next step: ask a licensed adviser the two questions above, this week · Done = both answers in writing
 ```
 
-**Not yet.** Four holes, and Payment is one of the three that stop a launch. Don't open an office. A partner
-usually costs a share of each sale, not a year of rent.
+**Not yet.** None of the four must-haves is a proven yes, so they can talk to buyers, but not sell, hire or sign. Don't
+open an office. A better score would not change that: you can know the rules very well, and they can still say no.
 
 **What "don't know" does to the score.** Leave the two unknowns out and it reads 73 / 140 = 52%, a C.
 Nothing got better; two questions just went missing.

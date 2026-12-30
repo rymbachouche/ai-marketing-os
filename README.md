@@ -56,7 +56,7 @@ the loop goes round again when customers answer.
 | Discover | An ideal customer you can defend, 10 real names, and the 5 questions to ask them |
 | Develop | One message your customer would repeat to a friend; the channel where they already look |
 | Master | A pipeline that adds up, a partner channel ("sell without selling"), and the lessons kept |
-| **Ready to go abroad?** (free) | 15 areas scored for one country, a letter from A to E, your weakest three, and how to go in |
+| **Ready to go abroad?** (free) | 15 areas scored for one country, four must-haves that can stop it, your weakest three, and what to test first |
 | **Check** (free) | Any page, post or pitch tested before a customer sees it |
 
 ## See it on an example
@@ -71,8 +71,8 @@ You'll see what the brain produced at each step: the setup, the constraint it fo
 it narrowed to, the message, and the pipeline maths. And what each free skill returned:
 
 - [`business.md`](examples/ai-startup-going-abroad/business.md): what `/setup` wrote
-- [`goal-maths.md`](examples/ai-startup-going-abroad/outputs/goal-maths.md): 15 customers worked back to 4 to 5 new conversations a week. Verdict: doesn't add up. The way out: a narrower customer, 2 a week
-- [`go-abroad.md`](examples/ai-startup-going-abroad/outputs/go-abroad.md): 49%, a D, and why a partner is the way in
+- [`goal-maths.md`](examples/ai-startup-going-abroad/outputs/goal-maths.md): 15 customers worked back to the win rate they need: more than 1 in 6. Verdict: can't say yet. The way out: a narrower customer, and a test on 10 conversations
+- [`go-abroad.md`](examples/ai-startup-going-abroad/outputs/go-abroad.md): 49%, a D, and why four must-haves come before the score
 - [`check.md`](examples/ai-startup-going-abroad/outputs/check.md): their homepage header, and their LinkedIn description, failed and fixed
 
 ## How it works
@@ -149,7 +149,7 @@ claude
 ```
 
 Then type `/setup`. About 5 minutes for the first 3 questions. Then `/goal-maths` on your 12-month goal,
-`/go-abroad` if a new country is next (about 10 minutes), and `/check` on your homepage or your pitch.
+`/go-abroad` if a new country is next (about 30 minutes), and `/check` on your homepage or your pitch.
 Or just say it: "is my goal realistic?", "are we ready to go abroad?", "check this".
 
 The automatic choice of skill needs [Python 3](https://www.python.org/downloads/), and on Windows also
@@ -181,7 +181,7 @@ Christensen, Tony Ulwick), OKRs (John Doerr), the four fits (Brian Balfour). The
 training I co-led at People of Growth, adapted here from an export-readiness questionnaire to
 software and services.
 
-[LinkedIn](https://www.linkedin.com/in/rymbachouche)
+[LinkedIn](https://www.linkedin.com/in/rymbachouche) · Only want the launch skills? [gtm-marketing-skills](https://github.com/rymbachouche/gtm-marketing-skills)
 
 ## Rights
 

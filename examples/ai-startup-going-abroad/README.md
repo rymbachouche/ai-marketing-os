@@ -12,7 +12,7 @@ The startup and its figures were written for this example. They are not a client
 
 - **Three challenges they gave:** "We need more sales in the UAE." · "Nobody replies on LinkedIn." · "Do we open an office in Dubai now?"
 - **Goal:** 15 UAE customers in 12 months, at about USD 1,200 (AED 4,400) a month each
-- **Worked backwards:** 15 customers ÷ about 8 selling months = about 2 signed a month → winning 1 in 10, about 19 new conversations every month. They have 3 deals open in total
+- **Worked backwards:** 6 hours a week for about 8 selling months leaves room for about 89 conversations → they must win more than 1 in 6. So far, 0 of 3
 - **Main constraint: the customer is too broad, not sales.** "Finance teams in the UAE" is far too many companies for 6 hours a week
 - **First step:** list 10 companies that would take your call this week. Done = 10 names in `brain/`
 

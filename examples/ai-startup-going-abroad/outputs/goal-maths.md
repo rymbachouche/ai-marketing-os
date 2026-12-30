@@ -5,26 +5,29 @@
 
 ```
 Goal:              15 UAE customers in 12 months
-Selling months:    8 (first 4 for licence, bank account, first partners) (guess)
+Already coming:    0 counted. 3 deals are open, but none has been won there yet
+Months to sign:    8 (first 4 for licence, bank account, first partners) (guess)
 Sales cycle:       not known yet. Every month it takes comes off the 8
-Closes needed:     15 ÷ 8 = about 2 a month
-Win rate:          1 in 10 (guess: new market, no local references yet)
-New conversations: 15 ÷ 8 × 10 = about 19 a month, 4 to 5 a week
-People to reach:   at 1 conversation per 10 people reached (guess), about 190 a month
-Time it takes:     43 people a week × 10 min + 4 to 5 calls × 40 min = about 10 hours a week (guess)
-They have:         6 hours a week (the CEO), 3 deals open
+They have:         6 hours a week (the CEO)
+One conversation:  10 people reached × 10 min + 1 call × 40 min = about 2 hours 20 (guess)
+Conversations:     6 hours a week for 8 months = about 89
+Win rate:          not known. 3 deals finished, 0 won
+Win rate needed:   15 ÷ 89 = a little more than 1 in 6
+If they win 1 in 10: 150 conversations, about 10 hours a week
 ```
 
-**Doesn't add up.** About 10 hours of selling a week are needed; 6 are there. And 3 open deals is
-less than a fifth of one month's need.
+**Can't say yet.** The win rate is missing. With 6 hours a week they must win more than 1 in 6, and so far
+they have won none of 3. At 1 in 10, the hours are not there.
 
-Three ways out:
-- **Change the goal:** 8 customers in year one. That is 10 conversations a month and about 5 hours a week
-- **Change the maths (pick):** narrow to companies that switched to a cloud ERP in the last 12 months, reached through the ERP partners. Warmer buyers win more often: at 1 in 4 (guess, to prove on the first 8 conversations), it takes 8 conversations a month, not 19
-- **Change the means:** a part-time seller for 2 days a week, about USD 2,000 (AED 7,300) a month (guess)
+Three ways to make it easier:
+- **Change the goal:** 8 customers in year one. Then winning 1 in 11 is enough
+- **Change the maths (pick):** narrow to companies that switched to a cloud ERP in the last 12 months, reached through the ERP partners. They have already decided to change, so they may say yes more often. That is a guess: test it
+- **Change the means:** a part-time seller for 2 days a week, about USD 2,000 (AED 7,300) a month (guess). Then 1 in 21 is enough
 
-Why the pick: a narrower customer is the main constraint, and it lifts the win rate. **The trap:** sending
+Why the pick: a narrower customer is the main constraint, and it is the one most likely to lift the win rate. **The trap:** sending
 more cold LinkedIn messages. 40 sent, 1 reply: more of it buys nothing.
 
-**Weekly number to track:** 2 new conversations with finance heads of recent cloud-ERP switchers.
-Count the first 8 once each has had time to finish. If fewer than 2 sign, go back to 4 to 5 a week or cut the goal.
+**The smallest test:** the next 10 serious conversations with finance heads of recent cloud-ERP switchers. Count them once each
+has had time to finish. 2 or more sign: go on, and keep counting, because 10 is a small number. None or 1: cut the goal or add hours.
+
+**Weekly number to track:** 2 to 3 new conversations.
